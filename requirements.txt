@@ -1,0 +1,9 @@
+pypdf
+transformers
+gradio
+numpy
+bitsandbytes==0.43.2
+triton==2.3.0
+torch
+huggingface-hub
+
